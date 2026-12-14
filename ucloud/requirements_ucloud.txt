@@ -1,0 +1,15 @@
+# UCloud (Linux) environment. Newer than the local requirements.txt, which pins numpy 1.26 only
+# because the local Windows CPU build of torch 2.3.1 breaks with numpy 2.
+numpy>=1.26
+rasterio>=1.3.10
+pystac-client>=0.8
+requests>=2.31
+requests-oauthlib>=2.0
+oauthlib>=3.2
+python-dotenv>=1.0
+scikit-learn>=1.5
+scipy>=1.13
+matplotlib>=3.8
+pillow>=10
+# torch and torchvision are installed by setup.sh (CPU or CUDA build)
+numcodecs>=0.12  # reads Google's ARCO-ERA5 Zarr chunks in build_labels.py

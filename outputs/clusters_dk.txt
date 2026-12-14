@@ -1,0 +1,26 @@
+
+radar and terrain, all patches (20000 patches; always guessing the majority class gives 0.862):
+  k=2 k-means: ARI=-0.004 NMI=0.000 mapped accuracy=0.862; NMI with month=0.001
+  k=2 GMM:     ARI=-0.000 NMI=0.000 mapped accuracy=0.862
+  safe share in the two k-means clusters: 0.87, 0.86
+  k=2: k-means mapped accuracy=0.862 NMI(label)=0.000 NMI(month)=0.001
+  k=3: k-means mapped accuracy=0.862 NMI(label)=0.000 NMI(month)=0.001
+  k=4: k-means mapped accuracy=0.862 NMI(label)=0.001 NMI(month)=0.020
+  k=5: k-means mapped accuracy=0.862 NMI(label)=0.002 NMI(month)=0.043
+  k=6: k-means mapped accuracy=0.862 NMI(label)=0.002 NMI(month)=0.042
+  k=7: k-means mapped accuracy=0.862 NMI(label)=0.001 NMI(month)=0.038
+  k=8: k-means mapped accuracy=0.862 NMI(label)=0.003 NMI(month)=0.066
+
+all features, clear days (5474 patches; always guessing the majority class gives 0.877):
+  k=2 k-means: ARI=-0.002 NMI=0.003 mapped accuracy=0.877; NMI with month=0.083
+  k=2 GMM:     ARI=0.005 NMI=0.007 mapped accuracy=0.877
+  safe share in the two k-means clusters: 0.86, 0.90
+  k=2: k-means mapped accuracy=0.877 NMI(label)=0.003 NMI(month)=0.083
+  k=3: k-means mapped accuracy=0.877 NMI(label)=0.002 NMI(month)=0.064
+  k=4: k-means mapped accuracy=0.877 NMI(label)=0.003 NMI(month)=0.080
+  k=5: k-means mapped accuracy=0.877 NMI(label)=0.004 NMI(month)=0.103
+  k=6: k-means mapped accuracy=0.877 NMI(label)=0.004 NMI(month)=0.104
+  k=7: k-means mapped accuracy=0.877 NMI(label)=0.004 NMI(month)=0.117
+  k=8: k-means mapped accuracy=0.877 NMI(label)=0.004 NMI(month)=0.116
+
+Saved results and PCA figures to outputs/clusters_dk

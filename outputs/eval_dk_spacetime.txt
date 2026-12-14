@@ -1,0 +1,196 @@
+Hyperparameters from outputs/tuning_dk.json: --lr 0.001 --weight-decay 0.0001 --optical-dropout 0.3 --unsafe-weight 2.0 --arch simple_cnn
+
+=== seed 42, space-time split: All inputs (optical, radar, terrain) ===
+Kept epoch 4/15, threshold P(safe) >= 0.932 | validation: loss=0.551 acc=0.888 auc=0.760
+Test: acc=0.882 acc_nov_apr=0.815 unsafe_recall=0.21 false_alarm=0.05 auc=0.762 mae=14.3 | at threshold: unsafe_recall=0.91 false_alarm=0.57
+
+=== seed 42, space-time split: Radar + terrain (optical hidden) ===
+Kept epoch 12/15, threshold P(safe) >= 0.930 | validation: loss=0.554 acc=0.901 auc=0.753
+Test: acc=0.896 acc_nov_apr=0.826 unsafe_recall=0.12 false_alarm=0.02 auc=0.765 mae=14.1 | at threshold: unsafe_recall=0.91 false_alarm=0.57
+
+=== seed 42, space-time split: Optical + radar, no terrain ===
+Kept epoch 12/15, threshold P(safe) >= 0.901 | validation: loss=0.595 acc=0.916 auc=0.678
+Test: acc=0.905 acc_nov_apr=0.828 unsafe_recall=0.00 false_alarm=0.00 auc=0.655 mae=16.3 | at threshold: unsafe_recall=0.92 false_alarm=0.73
+
+=== seed 42, space-time split: Optical + terrain, no radar ===
+Kept epoch 7/15, threshold P(safe) >= 0.902 | validation: loss=0.564 acc=0.904 auc=0.714
+Test: acc=0.899 acc_nov_apr=0.830 unsafe_recall=0.05 false_alarm=0.01 auc=0.742 mae=14.4 | at threshold: unsafe_recall=0.90 false_alarm=0.55
+
+=== seed 42, space-time split: No optical dropout ===
+Kept epoch 1/15, threshold P(safe) >= 0.882 | validation: loss=0.543 acc=0.899 auc=0.765
+Test: acc=0.891 acc_nov_apr=0.823 unsafe_recall=0.14 false_alarm=0.03 auc=0.755 mae=14.4 | at threshold: unsafe_recall=0.91 false_alarm=0.58
+
+=== seed 42, space-time split: ResNet-18 instead of small CNN ===
+Kept epoch 2/15, threshold P(safe) >= 0.852 | validation: loss=0.559 acc=0.890 auc=0.753
+Test: acc=0.878 acc_nov_apr=0.809 unsafe_recall=0.22 false_alarm=0.05 auc=0.768 mae=14.9 | at threshold: unsafe_recall=0.91 false_alarm=0.56
+
+=== seed 42, space-time split: Unsafe weight 2 ===
+Kept epoch 1/15, threshold P(safe) >= 0.871 | validation: loss=0.556 acc=0.916 auc=0.760
+Test: acc=0.905 acc_nov_apr=0.828 unsafe_recall=0.00 false_alarm=0.00 auc=0.750 mae=14.6 | at threshold: unsafe_recall=0.92 false_alarm=0.62
+
+=== seed 43, space-time split: All inputs (optical, radar, terrain) ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 10/15, threshold P(safe) >= 0.881 | validation: loss=0.525 acc=0.894 auc=0.750
+Test: acc=0.881 acc_nov_apr=0.805 unsafe_recall=0.14 false_alarm=0.03 auc=0.786 mae=14.3 | at threshold: unsafe_recall=0.90 false_alarm=0.48
+
+=== seed 43, space-time split: Radar + terrain (optical hidden) ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.840 | validation: loss=0.517 acc=0.912 auc=0.760
+Test: acc=0.890 acc_nov_apr=0.809 unsafe_recall=0.07 false_alarm=0.02 auc=0.788 mae=14.2 | at threshold: unsafe_recall=0.86 false_alarm=0.42
+
+=== seed 43, space-time split: Optical + radar, no terrain ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 12/15, threshold P(safe) >= 0.918 | validation: loss=0.568 acc=0.931 auc=0.645
+Test: acc=0.897 acc_nov_apr=0.810 unsafe_recall=0.00 false_alarm=0.00 auc=0.673 mae=16.3 | at threshold: unsafe_recall=0.95 false_alarm=0.80
+
+=== seed 43, space-time split: Optical + terrain, no radar ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 10/15, threshold P(safe) >= 0.851 | validation: loss=0.536 acc=0.899 auc=0.721
+Test: acc=0.883 acc_nov_apr=0.807 unsafe_recall=0.09 false_alarm=0.03 auc=0.762 mae=14.8 | at threshold: unsafe_recall=0.82 false_alarm=0.40
+
+=== seed 43, space-time split: No optical dropout ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 8/15, threshold P(safe) >= 0.871 | validation: loss=0.533 acc=0.884 auc=0.757
+Test: acc=0.881 acc_nov_apr=0.811 unsafe_recall=0.16 false_alarm=0.04 auc=0.791 mae=14.2 | at threshold: unsafe_recall=0.88 false_alarm=0.44
+
+=== seed 43, space-time split: ResNet-18 instead of small CNN ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 7/15, threshold P(safe) >= 0.865 | validation: loss=0.536 acc=0.878 auc=0.753
+Test: acc=0.877 acc_nov_apr=0.807 unsafe_recall=0.19 false_alarm=0.04 auc=0.782 mae=14.7 | at threshold: unsafe_recall=0.88 false_alarm=0.45
+
+=== seed 43, space-time split: Unsafe weight 2 ===
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.859 | validation: loss=0.522 acc=0.910 auc=0.750
+Test: acc=0.888 acc_nov_apr=0.808 unsafe_recall=0.07 false_alarm=0.02 auc=0.786 mae=14.2 | at threshold: unsafe_recall=0.89 false_alarm=0.46
+Note: 2 of 97788 patches have no patch file (damaged) and are left out.
+
+=== seed 44, space-time split: All inputs (optical, radar, terrain) ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.934 | validation: loss=0.468 acc=0.928 auc=0.787
+Test: acc=0.873 acc_nov_apr=0.780 unsafe_recall=0.05 false_alarm=0.01 auc=0.742 mae=16.4 | at threshold: unsafe_recall=0.85 false_alarm=0.53
+
+=== seed 44, space-time split: Radar + terrain (optical hidden) ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.927 | validation: loss=0.463 acc=0.931 auc=0.791
+Test: acc=0.876 acc_nov_apr=0.782 unsafe_recall=0.01 false_alarm=0.00 auc=0.739 mae=16.3 | at threshold: unsafe_recall=0.85 false_alarm=0.54
+
+=== seed 44, space-time split: Optical + radar, no terrain ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.924 | validation: loss=0.520 acc=0.931 auc=0.718
+Test: acc=0.877 acc_nov_apr=0.782 unsafe_recall=0.00 false_alarm=0.00 auc=0.652 mae=17.6 | at threshold: unsafe_recall=0.88 false_alarm=0.68
+
+=== seed 44, space-time split: Optical + terrain, no radar ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.921 | validation: loss=0.485 acc=0.931 auc=0.746
+Test: acc=0.877 acc_nov_apr=0.782 unsafe_recall=0.00 false_alarm=0.00 auc=0.701 mae=16.7 | at threshold: unsafe_recall=0.83 false_alarm=0.55
+
+=== seed 44, space-time split: No optical dropout ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.922 | validation: loss=0.464 acc=0.931 auc=0.791
+Test: acc=0.875 acc_nov_apr=0.782 unsafe_recall=0.03 false_alarm=0.01 auc=0.744 mae=16.5 | at threshold: unsafe_recall=0.85 false_alarm=0.52
+
+=== seed 44, space-time split: ResNet-18 instead of small CNN ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 5/15, threshold P(safe) >= 0.937 | validation: loss=0.473 acc=0.924 auc=0.779
+Test: acc=0.872 acc_nov_apr=0.777 unsafe_recall=0.05 false_alarm=0.01 auc=0.724 mae=16.9 | at threshold: unsafe_recall=0.85 false_alarm=0.56
+
+=== seed 44, space-time split: Unsafe weight 2 ===
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.933 | validation: loss=0.464 acc=0.927 auc=0.792
+Test: acc=0.874 acc_nov_apr=0.780 unsafe_recall=0.05 false_alarm=0.01 auc=0.743 mae=16.2 | at threshold: unsafe_recall=0.84 false_alarm=0.51
+Note: 2 of 89371 patches have no patch file (damaged) and are left out.
+
+=== seed 45, space-time split: All inputs (optical, radar, terrain) ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 12/15, threshold P(safe) >= 0.927 | validation: loss=0.674 acc=0.877 auc=0.723
+Test: acc=0.893 acc_nov_apr=0.823 unsafe_recall=0.10 false_alarm=0.02 auc=0.761 mae=14.3 | at threshold: unsafe_recall=0.92 false_alarm=0.59
+
+=== seed 45, space-time split: Radar + terrain (optical hidden) ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 4/15, threshold P(safe) >= 0.873 | validation: loss=0.664 acc=0.883 auc=0.723
+Test: acc=0.899 acc_nov_apr=0.829 unsafe_recall=0.03 false_alarm=0.01 auc=0.734 mae=14.4 | at threshold: unsafe_recall=0.87 false_alarm=0.56
+
+=== seed 45, space-time split: Optical + radar, no terrain ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.881 | validation: loss=0.695 acc=0.884 auc=0.725
+Test: acc=0.901 acc_nov_apr=0.829 unsafe_recall=0.00 false_alarm=0.00 auc=0.650 mae=16.4 | at threshold: unsafe_recall=0.87 false_alarm=0.65
+
+=== seed 45, space-time split: Optical + terrain, no radar ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 7/15, threshold P(safe) >= 0.906 | validation: loss=0.712 acc=0.884 auc=0.644
+Test: acc=0.898 acc_nov_apr=0.827 unsafe_recall=0.02 false_alarm=0.01 auc=0.720 mae=14.9 | at threshold: unsafe_recall=0.90 false_alarm=0.62
+
+=== seed 45, space-time split: No optical dropout ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 4/15, threshold P(safe) >= 0.899 | validation: loss=0.665 acc=0.884 auc=0.728
+Test: acc=0.899 acc_nov_apr=0.828 unsafe_recall=0.04 false_alarm=0.01 auc=0.749 mae=14.5 | at threshold: unsafe_recall=0.90 false_alarm=0.57
+
+=== seed 45, space-time split: ResNet-18 instead of small CNN ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 4/15, threshold P(safe) >= 0.858 | validation: loss=0.683 acc=0.870 auc=0.701
+Test: acc=0.888 acc_nov_apr=0.821 unsafe_recall=0.14 false_alarm=0.03 auc=0.750 mae=14.8 | at threshold: unsafe_recall=0.93 false_alarm=0.61
+
+=== seed 45, space-time split: Unsafe weight 2 ===
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+Kept epoch 7/15, threshold P(safe) >= 0.925 | validation: loss=0.667 acc=0.882 auc=0.741
+Test: acc=0.894 acc_nov_apr=0.821 unsafe_recall=0.07 false_alarm=0.02 auc=0.758 mae=14.5 | at threshold: unsafe_recall=0.91 false_alarm=0.55
+Note: 2 of 98994 patches have no patch file (damaged) and are left out.
+
+=== seed 46, space-time split: All inputs (optical, radar, terrain) ===
+Kept epoch 14/15, threshold P(safe) >= 0.933 | validation: loss=0.576 acc=0.883 auc=0.772
+Test: acc=0.862 acc_nov_apr=0.778 unsafe_recall=0.15 false_alarm=0.04 auc=0.753 mae=15.2 | at threshold: unsafe_recall=0.91 false_alarm=0.58
+
+=== seed 46, space-time split: Radar + terrain (optical hidden) ===
+Kept epoch 2/15, threshold P(safe) >= 0.893 | validation: loss=0.571 acc=0.904 auc=0.768
+Test: acc=0.881 acc_nov_apr=0.797 unsafe_recall=0.00 false_alarm=0.00 auc=0.755 mae=15.3 | at threshold: unsafe_recall=0.91 false_alarm=0.58
+
+=== seed 46, space-time split: Optical + radar, no terrain ===
+Kept epoch 14/15, threshold P(safe) >= 0.942 | validation: loss=0.649 acc=0.904 auc=0.648
+Test: acc=0.881 acc_nov_apr=0.797 unsafe_recall=0.00 false_alarm=0.00 auc=0.674 mae=18.3 | at threshold: unsafe_recall=0.90 false_alarm=0.69
+
+=== seed 46, space-time split: Optical + terrain, no radar ===
+Kept epoch 4/15, threshold P(safe) >= 0.890 | validation: loss=0.594 acc=0.904 auc=0.732
+Test: acc=0.881 acc_nov_apr=0.797 unsafe_recall=0.00 false_alarm=0.00 auc=0.713 mae=15.5 | at threshold: unsafe_recall=0.93 false_alarm=0.65
+
+=== seed 46, space-time split: No optical dropout ===
+Kept epoch 7/15, threshold P(safe) >= 0.929 | validation: loss=0.571 acc=0.893 auc=0.778
+Test: acc=0.874 acc_nov_apr=0.790 unsafe_recall=0.07 false_alarm=0.02 auc=0.748 mae=15.2 | at threshold: unsafe_recall=0.89 false_alarm=0.55
+
+=== seed 46, space-time split: ResNet-18 instead of small CNN ===
+Kept epoch 5/15, threshold P(safe) >= 0.916 | validation: loss=0.577 acc=0.904 auc=0.767
+Test: acc=0.881 acc_nov_apr=0.797 unsafe_recall=0.00 false_alarm=0.00 auc=0.741 mae=15.5 | at threshold: unsafe_recall=0.91 false_alarm=0.60
+
+=== seed 46, space-time split: Unsafe weight 2 ===
+Kept epoch 14/15, threshold P(safe) >= 0.939 | validation: loss=0.581 acc=0.870 auc=0.772
+Test: acc=0.846 acc_nov_apr=0.762 unsafe_recall=0.26 false_alarm=0.07 auc=0.756 mae=15.2 | at threshold: unsafe_recall=0.91 false_alarm=0.59
+
+Mean ± std over 5 seeds, space-time split. Percentages except AUC and capacity error. Inputs are satellite data only.
+
+| | Accuracy | Clear-day acc. | Cloudy-day acc. | Unsafe found | Safe flagged | Unsafe found (threshold) | Safe flagged (threshold) | AUC | Capacity error | Train / test patches |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| All inputs (optical, radar, terrain) | 87.8 ± 1.1 | 91.7 ± 0.8 | 86.3 ± 1.3 | 13 ± 6 | 3 ± 1 | 90 ± 3 | 55 ± 4 | 0.761 ± 0.016 | 14.9 ± 0.9 | 24760 / 59823 |
+| Radar + terrain (optical hidden) | 88.8 ± 1.0 | 92.2 ± 0.4 | 87.6 ± 1.2 | 5 ± 5 | 1 ± 1 | 88 ± 3 | 53 ± 6 | 0.756 ± 0.022 | 14.9 ± 0.9 | 24760 / 59823 |
+| Optical + radar, no terrain | 89.2 ± 1.3 | 92.5 ± 0.8 | 87.9 ± 1.5 | 0 ± 0 | 0 ± 0 | 90 ± 3 | 71 ± 6 | 0.661 ± 0.012 | 17.0 ± 0.9 | 24760 / 59823 |
+| Optical + terrain, no radar | 88.8 ± 1.0 | 92.2 ± 0.6 | 87.4 ± 1.2 | 3 ± 4 | 1 ± 1 | 88 ± 5 | 56 ± 10 | 0.727 ± 0.024 | 15.3 ± 0.9 | 24760 / 59823 |
+| Month-only guess | 89.2 ± 1.3 | 92.5 ± 0.8 | 87.9 ± 1.5 | 0 ± 0 | 0 ± 0 | 0 ± 0 | 0 ± 0 | 0.720 ± 0.012 | 17.7 ± 0.9 | 35679 / 59823 |
+| Most common class | 89.2 ± 1.3 | 92.5 ± 0.8 | 87.9 ± 1.5 | 0 ± 0 | 0 ± 0 | 0 ± 0 | 0 ± 0 | n/a | n/a | 35679 / 59823 |
+
+| | Accuracy | Clear-day acc. | Cloudy-day acc. | Unsafe found | Safe flagged | Unsafe found (threshold) | Safe flagged (threshold) | AUC | Capacity error | Train / test patches |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| No optical dropout | 88.4 ± 1.0 | 92.0 ± 0.7 | 87.0 ± 1.3 | 9 ± 6 | 2 ± 1 | 88 ± 3 | 53 ± 6 | 0.757 ± 0.019 | 15.0 ± 1.0 | 24760 / 59823 |
+| ResNet-18 instead of small CNN | 87.9 ± 0.6 | 92.2 ± 0.6 | 86.3 ± 0.7 | 12 ± 9 | 3 ± 2 | 89 ± 3 | 56 ± 6 | 0.753 ± 0.023 | 15.4 ± 0.9 | 24760 / 59823 |
+| Unsafe weight 2 | 88.1 ± 2.3 | 91.9 ± 1.6 | 86.7 ± 2.6 | 9 ± 10 | 2 ± 3 | 89 ± 3 | 55 ± 6 | 0.759 ± 0.016 | 14.9 ± 0.8 | 24760 / 59823 |
+
+Change from each step, paired by seed (changed minus reference, percentage points):
+
+| Change | Accuracy | Clear-day acc. | Cloudy-day acc. | Unsafe found | Safe flagged | Unsafe found (threshold) | Safe flagged (threshold) | AUC | Capacity error |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Add optical (vs radar + terrain) | -1.0 ± 0.6 | -0.4 ± 0.5 | -1.2 ± 0.7 | 8 ± 4 | 2 ± 1 | 2 ± 3 | 2 ± 3 | 0.005 ± 0.013 | 0.0 ± 0.1 |
+| Add terrain | -1.4 ± 0.8 | -0.8 ± 0.6 | -1.6 ± 0.9 | 13 ± 6 | 3 ± 1 | -0 ± 4 | -16 ± 10 | 0.100 ± 0.015 | -2.1 ± 0.7 |
+| Add radar | -0.9 ± 0.8 | -0.5 ± 0.8 | -1.1 ± 0.8 | 10 ± 5 | 2 ± 1 | 2 ± 4 | -1 ± 5 | 0.033 ± 0.010 | -0.4 ± 0.2 |
+| Optical dropout 0.3 (vs 0) | -0.6 ± 0.5 | -0.3 ± 0.3 | -0.7 ± 0.6 | 4 ± 4 | 1 ± 1 | 1 ± 1 | 2 ± 2 | 0.003 ± 0.007 | -0.1 ± 0.2 |
+| ResNet-18 (vs small CNN) | 0.1 ± 1.0 | 0.5 ± 0.5 | -0.1 ± 1.2 | -1 ± 8 | -0 ± 2 | -1 ± 1 | 0 ± 2 | -0.008 ± 0.009 | 0.5 ± 0.1 |
+| Unsafe weight 2 (vs 1) | 0.3 ± 1.4 | 0.2 ± 1.0 | 0.3 ± 1.6 | -4 ± 11 | -1 ± 3 | -1 ± 1 | -0 ± 3 | -0.002 ± 0.006 | 0.1 ± 0.2 |
+| All inputs vs month-only guess | -1.4 ± 0.8 | -0.8 ± 0.6 | -1.6 ± 0.9 | 13 ± 6 | 3 ± 1 | 90 ± 3 | 55 ± 4 | 0.041 ± 0.016 | -2.8 ± 0.5 |
+
+Saved per-split results to outputs/eval_dk_spacetime.json

@@ -1,0 +1,13 @@
+# Credentials
+.env
+
+# Data (rebuilt by fetch_bulk.py, fetch_terrain.py and build_labels.py)
+data/
+data_dk/
+data_pilot/
+
+# Python
+venv/
+venv_ucloud/
+__pycache__/
+*.pyc

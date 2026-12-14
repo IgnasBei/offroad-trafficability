@@ -1,0 +1,86 @@
+Hyperparameters from outputs/tuning_dk.json: --lr 0.001 --weight-decay 0.0001 --optical-dropout 0.3 --unsafe-weight 2.0 --arch simple_cnn
+
+=== seed 42, year split: All inputs (optical, radar, terrain) ===
+Note: 6 of 284955 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.860 | validation: loss=0.551 acc=0.890 auc=0.818
+Test: acc=0.916 acc_nov_apr=0.840 unsafe_recall=0.19 false_alarm=0.03 auc=0.819 mae=13.0 | at threshold: unsafe_recall=0.90 false_alarm=0.44
+
+=== seed 42, year split: Radar + terrain (optical hidden) ===
+Note: 6 of 284955 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.870 | validation: loss=0.552 acc=0.892 auc=0.817
+Test: acc=0.922 acc_nov_apr=0.848 unsafe_recall=0.14 false_alarm=0.02 auc=0.809 mae=13.0 | at threshold: unsafe_recall=0.90 false_alarm=0.45
+
+=== seed 42, year split: Optical + radar, no terrain ===
+Note: 6 of 284955 patches have no patch file (damaged) and are left out.
+Kept epoch 13/15, threshold P(safe) >= 0.910 | validation: loss=0.643 acc=0.897 auc=0.718
+Test: acc=0.933 acc_nov_apr=0.854 unsafe_recall=0.00 false_alarm=0.00 auc=0.720 mae=14.9 | at threshold: unsafe_recall=0.88 false_alarm=0.59
+
+=== seed 42, year split: Optical + terrain, no radar ===
+Note: 6 of 284955 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.863 | validation: loss=0.564 acc=0.888 auc=0.804
+Test: acc=0.918 acc_nov_apr=0.860 unsafe_recall=0.20 false_alarm=0.03 auc=0.809 mae=13.4 | at threshold: unsafe_recall=0.91 false_alarm=0.46
+Note: 6 of 284955 patches have no patch file (damaged) and are left out.
+
+=== seed 43, year split: All inputs (optical, radar, terrain) ===
+Note: 6 of 286428 patches have no patch file (damaged) and are left out.
+Kept epoch 15/15, threshold P(safe) >= 0.857 | validation: loss=0.527 acc=0.900 auc=0.815
+Test: acc=0.924 acc_nov_apr=0.844 unsafe_recall=0.13 false_alarm=0.02 auc=0.824 mae=13.0 | at threshold: unsafe_recall=0.88 false_alarm=0.40
+
+=== seed 43, year split: Radar + terrain (optical hidden) ===
+Note: 6 of 286428 patches have no patch file (damaged) and are left out.
+Kept epoch 11/15, threshold P(safe) >= 0.860 | validation: loss=0.534 acc=0.897 auc=0.806
+Test: acc=0.922 acc_nov_apr=0.844 unsafe_recall=0.13 false_alarm=0.02 auc=0.809 mae=13.0 | at threshold: unsafe_recall=0.88 false_alarm=0.42
+
+=== seed 43, year split: Optical + radar, no terrain ===
+Note: 6 of 286428 patches have no patch file (damaged) and are left out.
+Kept epoch 12/15, threshold P(safe) >= 0.883 | validation: loss=0.610 acc=0.908 auc=0.704
+Test: acc=0.933 acc_nov_apr=0.854 unsafe_recall=0.00 false_alarm=0.00 auc=0.731 mae=14.8 | at threshold: unsafe_recall=0.89 false_alarm=0.59
+
+=== seed 43, year split: Optical + terrain, no radar ===
+Note: 6 of 286428 patches have no patch file (damaged) and are left out.
+Kept epoch 15/15, threshold P(safe) >= 0.831 | validation: loss=0.523 acc=0.907 auc=0.821
+Test: acc=0.925 acc_nov_apr=0.862 unsafe_recall=0.15 false_alarm=0.02 auc=0.810 mae=13.3 | at threshold: unsafe_recall=0.87 false_alarm=0.41
+Note: 6 of 286428 patches have no patch file (damaged) and are left out.
+
+=== seed 44, year split: All inputs (optical, radar, terrain) ===
+Note: 6 of 286536 patches have no patch file (damaged) and are left out.
+Kept epoch 13/15, threshold P(safe) >= 0.903 | validation: loss=0.575 acc=0.886 auc=0.817
+Test: acc=0.921 acc_nov_apr=0.847 unsafe_recall=0.17 false_alarm=0.02 auc=0.819 mae=13.0 | at threshold: unsafe_recall=0.91 false_alarm=0.46
+
+=== seed 44, year split: Radar + terrain (optical hidden) ===
+Note: 6 of 286536 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.888 | validation: loss=0.570 acc=0.887 auc=0.818
+Test: acc=0.918 acc_nov_apr=0.845 unsafe_recall=0.20 false_alarm=0.03 auc=0.819 mae=12.9 | at threshold: unsafe_recall=0.92 false_alarm=0.46
+
+=== seed 44, year split: Optical + radar, no terrain ===
+Note: 6 of 286536 patches have no patch file (damaged) and are left out.
+Kept epoch 14/15, threshold P(safe) >= 0.901 | validation: loss=0.677 acc=0.888 auc=0.706
+Test: acc=0.933 acc_nov_apr=0.854 unsafe_recall=0.00 false_alarm=0.00 auc=0.729 mae=14.8 | at threshold: unsafe_recall=0.92 false_alarm=0.64
+
+=== seed 44, year split: Optical + terrain, no radar ===
+Note: 6 of 286536 patches have no patch file (damaged) and are left out.
+Kept epoch 13/15, threshold P(safe) >= 0.889 | validation: loss=0.595 acc=0.882 auc=0.793
+Test: acc=0.914 acc_nov_apr=0.856 unsafe_recall=0.19 false_alarm=0.03 auc=0.791 mae=13.5 | at threshold: unsafe_recall=0.90 false_alarm=0.49
+Note: 6 of 286536 patches have no patch file (damaged) and are left out.
+
+Mean ± std over 3 seeds, year split (test set from 2025-01-01). Percentages except AUC and capacity error. Inputs are satellite data only.
+
+| | Accuracy | Clear-day acc. | Cloudy-day acc. | Unsafe found | Safe flagged | Unsafe found (threshold) | Safe flagged (threshold) | AUC | Capacity error | Train / test patches |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| All inputs (optical, radar, terrain) | 92.1 ± 0.4 | 94.3 ± 0.3 | 91.0 ± 0.5 | 16 ± 3 | 3 ± 1 | 90 ± 1 | 44 ± 3 | 0.821 ± 0.003 | 13.0 ± 0.0 | 185286 / 63971 |
+| Radar + terrain (optical hidden) | 92.1 ± 0.2 | 93.8 ± 0.4 | 91.3 ± 0.1 | 16 ± 4 | 2 ± 1 | 90 ± 2 | 45 ± 2 | 0.812 ± 0.006 | 13.0 ± 0.0 | 185286 / 63971 |
+| Optical + radar, no terrain | 93.3 ± 0.0 | 95.0 ± 0.0 | 92.5 ± 0.0 | 0 ± 0 | 0 ± 0 | 90 ± 2 | 61 ± 3 | 0.727 ± 0.006 | 14.8 ± 0.0 | 185286 / 63971 |
+| Optical + terrain, no radar | 91.9 ± 0.6 | 94.2 ± 0.3 | 90.8 ± 0.7 | 18 ± 3 | 3 ± 1 | 89 ± 2 | 45 ± 4 | 0.804 ± 0.011 | 13.4 ± 0.1 | 185286 / 63971 |
+| Month-only guess | 93.3 ± 0.0 | 95.0 ± 0.0 | 92.5 ± 0.0 | 0 ± 0 | 0 ± 0 | 0 ± 0 | 0 ± 0 | 0.789 ± 0.002 | 15.8 ± 0.0 | 221996 / 63971 |
+| Most common class | 93.3 ± 0.0 | 95.0 ± 0.0 | 92.5 ± 0.0 | 0 ± 0 | 0 ± 0 | 0 ± 0 | 0 ± 0 | n/a | n/a | 221996 / 63971 |
+
+Change from each step, paired by seed (changed minus reference, percentage points):
+
+| Change | Accuracy | Clear-day acc. | Cloudy-day acc. | Unsafe found | Safe flagged | Unsafe found (threshold) | Safe flagged (threshold) | AUC | Capacity error |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Add optical (vs radar + terrain) | -0.0 ± 0.5 | 0.5 ± 0.5 | -0.3 ± 0.5 | 1 ± 4 | 0 ± 1 | -0 ± 1 | -1 ± 1 | 0.008 ± 0.008 | 0.0 ± 0.1 |
+| Add terrain | -1.2 ± 0.4 | -0.7 ± 0.2 | -1.5 ± 0.5 | 16 ± 3 | 3 ± 1 | 0 ± 2 | -17 ± 2 | 0.094 ± 0.004 | -1.8 ± 0.1 |
+| Add radar | 0.2 ± 0.5 | 0.1 ± 0.2 | 0.2 ± 0.6 | -1 ± 1 | -0 ± 1 | 1 ± 1 | -2 ± 1 | 0.017 ± 0.009 | -0.4 ± 0.1 |
+| All inputs vs month-only guess | -1.3 ± 0.4 | -0.7 ± 0.3 | -1.5 ± 0.5 | 16 ± 3 | 3 ± 1 | 90 ± 1 | 44 ± 3 | 0.032 ± 0.005 | -2.8 ± 0.0 |
+
+Saved per-split results to outputs/eval_dk_year.json
