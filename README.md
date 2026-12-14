@@ -58,7 +58,7 @@ Each step picks up where it stopped if the job is restarted. The steps:
    validation AUC, and scores only the best one on the test set (5 seeds).
 6. Compare: `python evaluate.py --data-dir data_dk --split space-time --ablations --hparams outputs/tuning_dk.json`,
    and again with `--split year --test-from 2025-01-01`.
-7. Figures: `python make_figures_dk.py . figures`.
+7. Figures: `python make_figures_dk.py . figures` and `python make_exploratory_figures.py . figures`.
 
 ## Inputs
 
@@ -184,7 +184,8 @@ the gap over the month-only guess doesn't grow.
 | `model.py` | Small CNN (or ResNet-18) with a safe/unsafe head and a soil-strength head. |
 | `soil_labels.py` | Soil strength and tractor risk formulas. |
 | `fetch_sentinel.py`, `fetch_radar.py`, `fetch_weather.py`, `tabular_baseline.py` | The Funen version. |
-| `make_figures_dk.py` | The result figures in `figures/`. |
+| `make_figures_dk.py` | The result figures in `figures/` (AUC by input, ROC curves). |
+| `make_exploratory_figures.py` | The other report figures: study area, monthly unsafe share, an example patch, the search, predicted probabilities. Needs `data_dk/`. |
 | `ucloud/` | Setup and the two job scripts. |
 
 ## Results included in the repository
@@ -197,4 +198,4 @@ The data folders aren't included (about 12 GB); the scripts above rebuild them. 
   by 2.5 to get kPa.
 - `outputs/clusters_dk.txt`: clustering on the Denmark data.
 - `checkpoints/dk_full.pt`: the demo model used by `app.py` and `predict.py`.
-- `figures/`: the two result figures.
+- `figures/`: the seven figures in the report.

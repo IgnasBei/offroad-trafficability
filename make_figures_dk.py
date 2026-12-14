@@ -1,4 +1,4 @@
-"""Make the Denmark report figures from evaluate.py's results (satellite-only inputs).
+r"""Make the Denmark report figures from evaluate.py's results (satellite-only inputs).
 
 Usage: python make_figures_dk.py <project folder> <output folder, e.g. figures>
 Reads <project>/outputs/eval_dk_spacetime.json and eval_dk_year.json.
@@ -71,7 +71,7 @@ results = splits["New places and dates (5 splits)"][0]
 curves = (("All inputs (optical, radar, terrain)", "All inputs", BLUE),
           ("Optical + radar, no terrain", "Optical + radar, no terrain", ORANGE),
           ("Month-only guess", "Month-only guess", AQUA))
-fig, ax = plt.subplots(figsize=(4.0, 3.6))
+fig, ax = plt.subplots(figsize=(3.6, 3.1))
 ax.plot([0, 1], [0, 1], color=MUTED, lw=0.8, ls=":")
 for name, label, color in curves:
     truth = np.concatenate([run["predictions"]["truth"] for run in results[name]])
@@ -80,7 +80,7 @@ for name, label, color in curves:
     auc = np.mean([run["auc"] for run in results[name]])
     ax.plot(fpr, tpr, color=color, lw=2, label=f"{label} (AUC {auc:.2f})")
 ax.axhline(0.9, color=MUTED, lw=0.8, ls="--")
-ax.text(0.98, 0.875, "90% of unsafe found", ha="right", va="top", fontsize=7, color=MUTED)
+ax.text(0.02, 0.915, "90% of unsafe found", ha="left", va="bottom", fontsize=7, color=MUTED)
 ax.set_xlabel("Safe patches flagged unsafe")
 ax.set_ylabel("Unsafe patches found")
 ax.set_xlim(0, 1)
